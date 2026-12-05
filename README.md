@@ -11,7 +11,7 @@ My notebook for learning data structures and algorithms in Java and Python. Each
 | :---: | :---: | :---: |
 | **0 / 15** | **0** | **1** |
 
-![Overall progress: 0 of 15 algorithms completed; 1 in progress and 14 planned.](assets/roadmap.svg)
+![Overall progress: 0 of 15 algorithms completed; 1 in progress and 14 planned.](assets/algorithm-progress.svg)
 
 **In progress** · [Euclidean algorithm (GCD)](01-math/euclidean-algorithm/)
 
