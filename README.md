@@ -19,7 +19,3 @@ My study notebook for data structures and algorithms. As I work through each top
 - **Notes** on when to use the algorithm, why it works, and its time and space complexity.
 - **A visual walkthrough** tracing one small input so I can recall the idea at a glance.
 - **Java and Python implementations** written as I study.
-
-## Commit style
-
-I use Conventional Commits in English, for example `docs: add binary search notes` or `feat: implement merge sort in Java`.
