@@ -1,26 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 64" width="640" height="64" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 52" width="468" height="52" role="img" aria-labelledby="title description">
   <title id="title">Roadmap completion: 0%</title>
-  <desc id="description">One outlined segment is in progress. Fourteen dim segments are planned. No algorithms are complete.</desc>
+  <desc id="description">The ring marks the algorithm in progress. The fourteen open circles mark planned algorithms. None are complete.</desc>
   <style>
     :root {
       --ink: #182d44;
       --teal: #096769;
-      --track: #778a9a;
+      --track: #697f91;
     }
     @media (prefers-color-scheme: dark) {
       :root {
         --ink: #f3f7fd;
         --teal: #88e0d9;
-        --track: #657f94;
+        --track: #90a5b6;
       }
     }
   </style>
-  <rect width="640" height="64" rx="8" fill="#537ba0" fill-opacity=".09"/>
-  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">
-    <text x="16" y="23" fill="var(--ink)">Overall progress</text>
-    <text x="624" y="23" text-anchor="end" fill="var(--teal)">0%</text>
+  <defs>
+    <pattern id="planned" patternUnits="userSpaceOnUse" width="32" height="52">
+      <circle cx="10" cy="37" r="4" fill="none" stroke="var(--track)" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15">
+    <text x="0" y="16" font-weight="600" fill="var(--ink)">Overall progress</text>
+    <text x="468" y="16" text-anchor="end" fill="var(--teal)">0% complete</text>
   </g>
-  <!-- Each segment represents one indexed algorithm. -->
-  <path d="M57 43h567" stroke="var(--track)" stroke-width="10" stroke-dasharray="36 5"/>
-  <rect x="16" y="38" width="36" height="10" fill="var(--teal)" fill-opacity=".10" stroke="var(--teal)" stroke-width="2"/>
+  <!-- The line breaks at each open circle to let the page background show through. -->
+  <path d="M18 37h436" stroke="var(--track)" stroke-opacity=".5" stroke-dasharray="24 8" stroke-dashoffset="4"/>
+  <rect x="26" width="442" height="52" fill="url(#planned)"/>
+  <circle cx="10" cy="37" r="8" fill="var(--teal)" fill-opacity=".10" stroke="var(--teal)"/>
+  <circle cx="10" cy="37" r="3.5" fill="var(--teal)"/>
 </svg>
