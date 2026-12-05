@@ -1,7 +1,5 @@
 # ![Data Structures & Algorithms · Learn · Implement · Master](assets/header.svg)
 
-![Java](https://img.shields.io/badge/Java-365474?style=flat-square) [![LeetCode](https://img.shields.io/badge/LeetCode-403323?style=flat-square&logo=leetcode&logoColor=FFC16B)](https://leetcode.com/) ![Daily Learning](https://img.shields.io/badge/Daily_Learning-214E55?style=flat-square) ![Open Source · license unspecified](https://img.shields.io/badge/Open_Source-license_unspecified-445164?style=flat-square)
-
 My notebook for learning data structures and algorithms in Java and Python. Each entry follows one idea from a hand-traced example to an implementation in both languages, with practice problems alongside it.
 
 ## Learning Progress

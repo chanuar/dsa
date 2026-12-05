@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="244" viewBox="0 0 1000 244" role="img" aria-labelledby="title description">
+  <title id="title">Euclidean Algorithm</title>
+  <desc id="description">Greatest common divisor. A 48 by 18 rectangle is partitioned into squares with sides 18, 18, 12, 6 and 6.</desc>
+  <style>
+    :root { --ink: #182d44; --teal: #096769; --edge: #406583; }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #f3f7fd; --teal: #88e0d9; --edge: #8caec8; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="wash" x2="1" y2=".35">
+      <stop stop-color="#537ba0" stop-opacity=".06"/>
+      <stop offset=".58" stop-color="#537ba0" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#258c98" stop-opacity=".20"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="var(--edge)" opacity=".15"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1000" height="244" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="244" fill="url(#wash)"/>
+    <rect x="564" width="436" height="244" fill="url(#grid)"/>
+    <g font-family="Segoe UI, Arial, sans-serif">
+      <text x="44" y="58" font-size="16" letter-spacing="3" font-weight="600" fill="var(--teal)">MATHEMATICS</text>
+      <text x="41" y="131" font-size="54" font-weight="700" fill="var(--ink)">Euclidean Algorithm</text>
+      <text x="44" y="184" font-size="23" letter-spacing="1" fill="var(--teal)">Greatest common divisor</text>
+    </g>
+    <g transform="translate(604 59)">
+      <rect width="336" height="126" fill="var(--teal)" fill-opacity=".09" stroke="var(--edge)" stroke-width="1.5"/>
+      <path d="M126 0v126 M252 0v126 M252 84h84 M294 84v42" stroke="var(--edge)" stroke-width="1.5"/>
+      <rect x="252" y="84" width="84" height="42" fill="var(--teal)" fill-opacity=".2" stroke="var(--teal)" stroke-width="2"/>
+      <g text-anchor="middle" dominant-baseline="central" fill="var(--ink)" font-family="Consolas, monospace" font-size="26">
+        <text x="63" y="63">18</text><text x="189" y="63">18</text><text x="294" y="42">12</text>
+        <g font-size="19"><text x="273" y="105">6</text><text x="315" y="105">6</text></g>
+      </g>
+    </g>
+  </g>
+</svg>
