@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 64" width="640" height="64" role="img" aria-labelledby="title description">
+  <title id="title">Roadmap completion: 0%</title>
+  <desc id="description">One outlined segment is in progress. Fourteen dim segments are planned. No algorithms are complete.</desc>
+  <rect width="640" height="64" rx="8" fill="#12263C"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">
+    <text x="16" y="23" fill="#ECF3FA">Overall progress</text>
+    <text x="624" y="23" text-anchor="end" fill="#9FE3E1">0%</text>
+  </g>
+  <!-- Each segment represents one indexed algorithm. -->
+  <path d="M16 43h608" stroke="#425B71" stroke-width="10" stroke-dasharray="36 5"/>
+  <rect x="16" y="38" width="36" height="10" fill="#173844" stroke="#8CDDD6" stroke-width="2"/>
+</svg>
