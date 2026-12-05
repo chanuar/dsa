@@ -1,12 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 64" width="640" height="64" role="img" aria-labelledby="title description">
   <title id="title">Roadmap completion: 0%</title>
   <desc id="description">One outlined segment is in progress. Fourteen dim segments are planned. No algorithms are complete.</desc>
-  <rect width="640" height="64" rx="8" fill="#12263C"/>
+  <style>
+    :root {
+      --ink: #182d44;
+      --teal: #096769;
+      --track: #778a9a;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #f3f7fd;
+        --teal: #88e0d9;
+        --track: #657f94;
+      }
+    }
+  </style>
+  <rect width="640" height="64" rx="8" fill="#537ba0" fill-opacity=".09"/>
   <g font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">
-    <text x="16" y="23" fill="#ECF3FA">Overall progress</text>
-    <text x="624" y="23" text-anchor="end" fill="#9FE3E1">0%</text>
+    <text x="16" y="23" fill="var(--ink)">Overall progress</text>
+    <text x="624" y="23" text-anchor="end" fill="var(--teal)">0%</text>
   </g>
   <!-- Each segment represents one indexed algorithm. -->
-  <path d="M16 43h608" stroke="#425B71" stroke-width="10" stroke-dasharray="36 5"/>
-  <rect x="16" y="38" width="36" height="10" fill="#173844" stroke="#8CDDD6" stroke-width="2"/>
+  <path d="M57 43h567" stroke="var(--track)" stroke-width="10" stroke-dasharray="36 5"/>
+  <rect x="16" y="38" width="36" height="10" fill="var(--teal)" fill-opacity=".10" stroke="var(--teal)" stroke-width="2"/>
 </svg>
