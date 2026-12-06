@@ -29,11 +29,14 @@ Each remainder is smaller than the divisor. When the second value reaches zero, 
 ## Algorithm Visualization
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/euclid-trace-dark.gif">
-  <img src="assets/euclid-trace.gif" alt="Euclid's loop on a 48 by 18 rectangle. Each division fits squares into the remaining strip. The remainders are 12, then 6, then 0, so the GCD is 6.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/gcd-tiling.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/euclid-number-line-dark.gif">
+  <img src="assets/euclid-number-line-light.gif" alt="Dividing 48 by 18 leaves 12. Dividing 18 by 12 leaves 6. Dividing 12 by 6 leaves zero, so the GCD is 6.">
 </picture>
 
-The number inside a square is its side length. The unfilled strip becomes the next input. [View the static diagram](assets/gcd-tiling.svg).
+Start at 0 and jump by 18. Two jumps reach 36, leaving 12 to reach 48. On the next line, 18 becomes the target and 12 becomes the jump size. The first jump size that lands exactly on its target is the GCD.
+
+[See the same divisions as a static rectangle tiling](assets/gcd-tiling.svg).
 
 ## Step-by-step Example
 
