@@ -9,3 +9,18 @@ def gcd(a, b):
     return a
 
 print(gcd(48, 18))
+
+
+def check(a, b, expected):
+    result = gcd(a, b)
+    status = "OK  " if result == expected else "FAIL"
+    print(f"{status} gcd({a}, {b}) = {result} (expected {expected})")
+
+
+check(48, 18, 6)
+check(18, 48, 6)
+check(17, 5, 1)
+check(7, 7, 7)
+check(12, 0, 12)
+check(0, 12, 12)
+check(1071, 462, 21)

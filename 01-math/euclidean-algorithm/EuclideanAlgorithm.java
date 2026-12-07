@@ -11,4 +11,21 @@ public class EuclideanAlgorithm {
         }
         return a;
     }
+
+    public static void main(String[] args) {
+        EuclideanAlgorithm e = new EuclideanAlgorithm();
+        check(e, 48, 18, 6);
+        check(e, 18, 48, 6);
+        check(e, 17, 5, 1);
+        check(e, 7, 7, 7);
+        check(e, 12, 0, 12);
+        check(e, 0, 12, 12);
+        check(e, 1071, 462, 21);
+    }
+
+    private static void check(EuclideanAlgorithm e, int a, int b, int expected) {
+        int result = e.gcd(a, b);
+        String status = result == expected ? "OK  " : "FAIL";
+        System.out.printf("%s gcd(%d, %d) = %d (expected %d)%n", status, a, b, result, expected);
+    }
 }
