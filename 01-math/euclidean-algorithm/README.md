@@ -54,6 +54,6 @@ Start at 0 and jump by 18. Two jumps reach 36, leaving 12 to reach 48. On the ne
 - **Find a shared unit.** The longest equal pieces you can cut from lengths 48 and 18, with nothing left over, have length 6.
 - **Test for coprimality.** Two integers are coprime exactly when their GCD is 1.
 
-Implementation stubs · [Java](EuclideanAlgorithm.java) · [Python](euclidean_algorithm.py)
+Implementations · [Java](EuclideanAlgorithm.java) · [Python](euclidean_algorithm.py)
 
 [Exercises](exercises/) · [Back to the algorithm index](../../README.md#algorithm-index)

@@ -7,17 +7,17 @@ My notebook for learning data structures and algorithms in Java and Python. Each
 <!-- progress:start -->
 | Algorithms studied | Problems solved | Weeks of learning |
 | :---: | :---: | :---: |
-| **0 / 15** | **0** | **1** |
+| **1 / 15** | **1** | **2** |
 
-![Overall progress: 0 of 15 algorithms completed; 1 in progress and 14 planned.](assets/algorithm-progress.svg)
+![Overall progress: 1 of 15 algorithms completed; 1 up next and 13 planned.](assets/algorithm-progress.svg)
 
-**In progress** · [Euclidean algorithm (GCD)](01-math/euclidean-algorithm/)
+**Completed** · [Euclidean algorithm (GCD)](01-math/euclidean-algorithm/)
 
-The visual notes are ready. The Java and Python implementations are next.
+**Up next** · [Sieve of Eratosthenes](01-math/sieve-of-eratosthenes/)
 
 | Solved by difficulty | Easy | Medium | Hard |
 | :--- | :---: | :---: | :---: |
-| LeetCode problems | 0 | 0 | 0 |
+| LeetCode problems | 1 | 0 | 0 |
 <!-- progress:end -->
 
 <details>
@@ -34,7 +34,7 @@ The visual notes are ready. The Java and Python implementations are next.
 <!-- index:start -->
 | Category | Algorithms | Studied |
 | :--- | :--- | :---: |
-| [Mathematics](01-math/) | [Euclidean algorithm (GCD)](01-math/euclidean-algorithm/) · [Sieve of Eratosthenes](01-math/sieve-of-eratosthenes/) · [Binary exponentiation](01-math/binary-exponentiation/) | 0 / 3 |
+| [Mathematics](01-math/) | [Euclidean algorithm (GCD)](01-math/euclidean-algorithm/) · [Sieve of Eratosthenes](01-math/sieve-of-eratosthenes/) · [Binary exponentiation](01-math/binary-exponentiation/) | 1 / 3 |
 | [Searching](02-searching/) | [Binary search](02-searching/binary-search/) · [Quickselect](02-searching/quickselect/) | 0 / 2 |
 | [Arrays & Hashing](03-array-patterns/) | [Two pointers](03-array-patterns/two-pointers/) · [Sliding window](03-array-patterns/sliding-window/) · [Prefix sum](03-array-patterns/prefix-sum/) · [Kadane’s algorithm](03-array-patterns/kadane/) | 0 / 4 |
 | [Sorting](04-sorting/) | [Merge sort](04-sorting/merge-sort/) · [Quicksort](04-sorting/quick-sort/) | 0 / 2 |

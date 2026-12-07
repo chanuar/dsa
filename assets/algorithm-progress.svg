@@ -1,17 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 52" width="468" height="52" role="img" aria-labelledby="title description">
-  <title id="title">Roadmap completion: 0%</title>
-  <desc id="description">The ring marks the algorithm in progress. The fourteen open circles mark planned algorithms. None are complete.</desc>
+  <title id="title">Roadmap completion: 7%</title>
+  <desc id="description">The filled circle with a check mark is the one completed algorithm. The ring marks the algorithm up next. The thirteen open circles mark planned algorithms.</desc>
   <style>
     :root {
       --ink: #182d44;
       --teal: #096769;
       --track: #697f91;
+      --on-teal: #ffffff;
     }
     @media (prefers-color-scheme: dark) {
       :root {
         --ink: #f3f7fd;
         --teal: #88e0d9;
         --track: #90a5b6;
+        --on-teal: #0d1117;
       }
     }
   </style>
@@ -22,11 +24,16 @@
   </defs>
   <g font-family="Segoe UI, Arial, sans-serif" font-size="15">
     <text x="0" y="16" font-weight="600" fill="var(--ink)">Overall progress</text>
-    <text x="468" y="16" text-anchor="end" fill="var(--teal)">0% complete</text>
+    <text x="468" y="16" text-anchor="end" fill="var(--teal)">7% complete</text>
   </g>
   <!-- The line breaks at each open circle to let the page background show through. -->
   <path d="M18 37h436" stroke="var(--track)" stroke-opacity=".5" stroke-dasharray="24 8" stroke-dashoffset="4"/>
-  <rect x="26" width="442" height="52" fill="url(#planned)"/>
-  <circle cx="10" cy="37" r="8" fill="var(--teal)" fill-opacity=".10" stroke="var(--teal)"/>
-  <circle cx="10" cy="37" r="3.5" fill="var(--teal)"/>
+  <rect x="58" width="410" height="52" fill="url(#planned)"/>
+  <!-- Completed: Euclidean algorithm -->
+  <path d="M18 37h16" stroke="var(--teal)" stroke-width="2"/>
+  <circle cx="10" cy="37" r="8" fill="var(--teal)"/>
+  <path d="M6.5 37.2l2.4 2.4 4.6-4.9" fill="none" stroke="var(--on-teal)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Up next -->
+  <circle cx="42" cy="37" r="8" fill="var(--teal)" fill-opacity=".10" stroke="var(--teal)"/>
+  <circle cx="42" cy="37" r="3.5" fill="var(--teal)"/>
 </svg>
