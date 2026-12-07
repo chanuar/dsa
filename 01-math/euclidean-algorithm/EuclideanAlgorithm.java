@@ -23,6 +23,10 @@ public class EuclideanAlgorithm {
         check(e, 12, 0, 12);
         check(e, 0, 12, 12);
         check(e, 1071, 462, 21);
+        check(e, -12, 8, 4);
+        check(e, 12, -8, 4);
+        check(e, -12, -8, 4);
+        check(e, 0, -5, 5);
     }
 
     private static void check(EuclideanAlgorithm e, int a, int b, int expected) {
