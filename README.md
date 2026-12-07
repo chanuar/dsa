@@ -7,7 +7,7 @@ My notebook for learning data structures and algorithms in Java and Python. Each
 <!-- progress:start -->
 | Algorithms studied | Problems solved | Weeks of learning |
 | :---: | :---: | :---: |
-| **1 / 15** | **1** | **2** |
+| **1 / 15** | **2** | **2** |
 
 ![Overall progress: 1 of 15 algorithms completed; 1 up next and 13 planned.](assets/algorithm-progress.svg)
 
@@ -17,7 +17,7 @@ My notebook for learning data structures and algorithms in Java and Python. Each
 
 | Solved by difficulty | Easy | Medium | Hard |
 | :--- | :---: | :---: | :---: |
-| LeetCode problems | 1 | 0 | 0 |
+| LeetCode problems | 2 | 0 | 0 |
 <!-- progress:end -->
 
 <details>
