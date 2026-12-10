@@ -34,7 +34,6 @@ public class FloydCycleDetection {
         check(f, new int[]{}, -1);
     }
 
-    // Builds the list and returns its nodes in order.
     private static ListNode[] build(int[] values, int pos) {
         ListNode[] nodes = new ListNode[values.length];
         for (int i = 0; i < values.length; i++) {

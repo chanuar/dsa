@@ -16,7 +16,6 @@ def cycle_start(head):
     pass
 
 
-# Builds the list and returns its nodes in order.
 def build(values, pos):
     nodes = [ListNode(v) for v in values]
     for i in range(1, len(nodes)):
