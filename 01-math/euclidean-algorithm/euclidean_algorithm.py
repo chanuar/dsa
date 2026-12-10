@@ -1,6 +1,5 @@
 def gcd(a, b):
-    a = abs(a)
-    b = abs(b)
+    a, b = abs(a), abs(b)
     while b > 0:
         c = a % b
         if c == 0:
