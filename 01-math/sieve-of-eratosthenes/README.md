@@ -1,16 +1,17 @@
 # Sieve of Eratosthenes
 
-## Summary
+**In progress** · Mathematics
 
-<!-- What problem does this solve? When would I use it? -->
+Which numbers from 2 through 30 are prime? Start with a grid and mark the numbers you can rule out. Remember to include the upper bound when it is prime.
 
-## Visual walkthrough
+Starter files with checks · [Java](SieveOfEratosthenes.java) · [Python](sieve_of_eratosthenes.py)
 
-<!-- Pick a small input and trace what changes at each step.
-     Save the diagram alongside this README and embed it here. -->
+## Practice queue
 
-## Complexity
+- [204. Count Primes](exercises/LC204_CountPrimes.java)
+- [1175. Prime Arrangements](exercises/LC1175_PrimeArrangements.java)
+- [2523. Closest Prime Numbers in Range](exercises/LC2523_ClosestPrimeNumbersInRange.java)
 
-<!-- Give the time and space complexity and explain what each variable measures. -->
+---
 
-[Java](SieveOfEratosthenes.java) · [Python](sieve_of_eratosthenes.py) · [Exercises](exercises/)
+[← Euclidean algorithm](../euclidean-algorithm/) · [Algorithm index](../../README.md#algorithm-index) · [Binary Exponentiation](../binary-exponentiation/) →

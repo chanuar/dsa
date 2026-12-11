@@ -1,16 +1,11 @@
 # Sliding Window
 
-## Summary
+**Planned** · Array patterns
 
-<!-- What problem does this solve? When would I use it? -->
+Which three consecutive values in `[4, -2, 6, 3, 1]` have the largest sum? Track what enters and leaves as the window moves one place.
 
-## Visual walkthrough
+Starter files with checks · [Java](SlidingWindow.java) · [Python](sliding_window.py)
 
-<!-- Pick a small input and trace what changes at each step.
-     Save the diagram alongside this README and embed it here. -->
+---
 
-## Complexity
-
-<!-- Give the time and space complexity and explain what each variable measures. -->
-
-[Java](SlidingWindow.java) · [Python](sliding_window.py) · [Exercises](exercises/)
+← [Two Pointers](../two-pointers/) · [Algorithm index](../../README.md#algorithm-index) · [Prefix Sum](../prefix-sum/) →

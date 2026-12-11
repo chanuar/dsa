@@ -1,16 +1,11 @@
 # Breadth-First Search (BFS)
 
-## Summary
+**Planned** · Graphs
 
-<!-- What problem does this solve? When would I use it? -->
+Starting at A, how many edges does it take to reach each vertex? Try A → B, A → C and B → D, with E isolated. Group the vertices by distance.
 
-## Visual walkthrough
+Starter files with checks · [Java](BFS.java) · [Python](bfs.py)
 
-<!-- Pick a small input and trace what changes at each step.
-     Save the diagram alongside this README and embed it here. -->
+---
 
-## Complexity
-
-<!-- Give the time and space complexity and explain what each variable measures. -->
-
-[Java](BFS.java) · [Python](bfs.py) · [Exercises](exercises/)
+← [Floyd’s Cycle Detection](../../05-linked-lists/floyd-cycle-detection/) · [Algorithm index](../../README.md#algorithm-index) · [Depth-First Search (DFS)](../dfs/) →

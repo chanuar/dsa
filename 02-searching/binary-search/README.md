@@ -1,16 +1,11 @@
 # Binary Search
 
-## Summary
+**Planned** · Searching
 
-<!-- What problem does this solve? When would I use it? -->
+Where would you look for `9` in the sorted array `[2, 5, 7, 9, 14]`? Track the remaining search interval. Then try a missing value such as `8`.
 
-## Visual walkthrough
+Starter files with checks · [Java](BinarySearch.java) · [Python](binary_search.py)
 
-<!-- Pick a small input and trace what changes at each step.
-     Save the diagram alongside this README and embed it here. -->
+---
 
-## Complexity
-
-<!-- Give the time and space complexity and explain what each variable measures. -->
-
-[Java](BinarySearch.java) · [Python](binary_search.py) · [Exercises](exercises/)
+← [Binary Exponentiation](../../01-math/binary-exponentiation/) · [Algorithm index](../../README.md#algorithm-index) · [Quickselect](../quickselect/) →

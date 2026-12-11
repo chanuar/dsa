@@ -1,16 +1,11 @@
 # Binary Exponentiation
 
-## Summary
+**Planned** · Mathematics
 
-<!-- What problem does this solve? When would I use it? -->
+How many multiplications do you need to compute `3¹³`? Sketch a way to reuse powers you have already calculated. What changes if the exponent is zero?
 
-## Visual walkthrough
+Starter files with checks · [Java](BinaryExponentiation.java) · [Python](binary_exponentiation.py)
 
-<!-- Pick a small input and trace what changes at each step.
-     Save the diagram alongside this README and embed it here. -->
+---
 
-## Complexity
-
-<!-- Give the time and space complexity and explain what each variable measures. -->
-
-[Java](BinaryExponentiation.java) · [Python](binary_exponentiation.py) · [Exercises](exercises/)
+← [Sieve of Eratosthenes](../sieve-of-eratosthenes/) · [Algorithm index](../../README.md#algorithm-index) · [Binary Search](../../02-searching/binary-search/) →

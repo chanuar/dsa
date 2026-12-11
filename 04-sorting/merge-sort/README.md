@@ -1,16 +1,11 @@
 # Merge Sort
 
-## Summary
+**Planned** · Sorting
 
-<!-- What problem does this solve? When would I use it? -->
+Sort `[5, 2, 4, 1]` by splitting it into smaller runs. When two sorted runs meet, which values do you need to compare?
 
-## Visual walkthrough
+Starter files with checks · [Java](MergeSort.java) · [Python](merge_sort.py)
 
-<!-- Pick a small input and trace what changes at each step.
-     Save the diagram alongside this README and embed it here. -->
+---
 
-## Complexity
-
-<!-- Give the time and space complexity and explain what each variable measures. -->
-
-[Java](MergeSort.java) · [Python](merge_sort.py) · [Exercises](exercises/)
+← [Kadane’s Algorithm](../../03-array-patterns/kadane/) · [Algorithm index](../../README.md#algorithm-index) · [Quicksort](../quick-sort/) →

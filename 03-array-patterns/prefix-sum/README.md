@@ -1,16 +1,11 @@
 # Prefix Sum
 
-## Summary
+**Planned** · Array patterns
 
-<!-- What problem does this solve? When would I use it? -->
+How could you answer several range-sum queries on `[3, -1, 4, 2]`? Draw a running total at each boundary, including the one before the first value.
 
-## Visual walkthrough
+Starter files with checks · [Java](PrefixSum.java) · [Python](prefix_sum.py)
 
-<!-- Pick a small input and trace what changes at each step.
-     Save the diagram alongside this README and embed it here. -->
+---
 
-## Complexity
-
-<!-- Give the time and space complexity and explain what each variable measures. -->
-
-[Java](PrefixSum.java) · [Python](prefix_sum.py) · [Exercises](exercises/)
+← [Sliding Window](../sliding-window/) · [Algorithm index](../../README.md#algorithm-index) · [Kadane’s Algorithm](../kadane/) →

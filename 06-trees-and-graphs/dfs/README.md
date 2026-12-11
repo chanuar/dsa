@@ -1,16 +1,11 @@
 # Depth-First Search (DFS)
 
-## Summary
+**Planned** · Graphs
 
-<!-- What problem does this solve? When would I use it? -->
+A lists B before C, and B leads to D. Starting at A, in what order do you first visit the vertices? Mark where you have to backtrack.
 
-## Visual walkthrough
+Starter files with checks · [Java](DFS.java) · [Python](dfs.py)
 
-<!-- Pick a small input and trace what changes at each step.
-     Save the diagram alongside this README and embed it here. -->
+---
 
-## Complexity
-
-<!-- Give the time and space complexity and explain what each variable measures. -->
-
-[Java](DFS.java) · [Python](dfs.py) · [Exercises](exercises/)
+← [Breadth-First Search (BFS)](../bfs/) · [Algorithm index](../../README.md#algorithm-index) · [Dijkstra’s Algorithm](../dijkstra/) →

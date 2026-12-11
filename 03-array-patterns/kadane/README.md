@@ -1,16 +1,11 @@
 # Kadane’s Algorithm
 
-## Summary
+**Planned** · Array patterns
 
-<!-- What problem does this solve? When would I use it? -->
+Which nonempty stretch of `[-3, 4, -1, 2, -6]` has the largest sum? Compare the best stretch ending at each position with the best one seen so far.
 
-## Visual walkthrough
+Starter files with checks · [Java](Kadane.java) · [Python](kadane.py)
 
-<!-- Pick a small input and trace what changes at each step.
-     Save the diagram alongside this README and embed it here. -->
+---
 
-## Complexity
-
-<!-- Give the time and space complexity and explain what each variable measures. -->
-
-[Java](Kadane.java) · [Python](kadane.py) · [Exercises](exercises/)
+← [Prefix Sum](../prefix-sum/) · [Algorithm index](../../README.md#algorithm-index) · [Merge Sort](../../04-sorting/merge-sort/) →

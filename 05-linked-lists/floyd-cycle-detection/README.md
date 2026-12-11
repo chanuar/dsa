@@ -1,16 +1,11 @@
 # Floyd’s Cycle Detection
 
-## Summary
+**Planned** · Linked lists
 
-<!-- What problem does this solve? When would I use it? -->
+Follow the links in `A → B → C → D → B`. Can you detect the loop and find its entry without recording every visited node?
 
-## Visual walkthrough
+Starter files with checks · [Java](FloydCycleDetection.java) · [Python](floyd_cycle_detection.py)
 
-<!-- Pick a small input and trace what changes at each step.
-     Save the diagram alongside this README and embed it here. -->
+---
 
-## Complexity
-
-<!-- Give the time and space complexity and explain what each variable measures. -->
-
-[Java](FloydCycleDetection.java) · [Python](floyd_cycle_detection.py) · [Exercises](exercises/)
+← [Quicksort](../../04-sorting/quick-sort/) · [Algorithm index](../../README.md#algorithm-index) · [Breadth-First Search (BFS)](../../06-trees-and-graphs/bfs/) →

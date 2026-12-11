@@ -1,16 +1,11 @@
 # Two Pointers
 
-## Summary
+**Planned** · Array patterns
 
-<!-- What problem does this solve? When would I use it? -->
+Which two indices in `[1, 3, 5, 8, 12]` give a sum of `11`? Start at opposite ends and decide which candidate the sorted order lets you rule out.
 
-## Visual walkthrough
+Starter files with checks · [Java](TwoPointers.java) · [Python](two_pointers.py)
 
-<!-- Pick a small input and trace what changes at each step.
-     Save the diagram alongside this README and embed it here. -->
+---
 
-## Complexity
-
-<!-- Give the time and space complexity and explain what each variable measures. -->
-
-[Java](TwoPointers.java) · [Python](two_pointers.py) · [Exercises](exercises/)
+← [Quickselect](../../02-searching/quickselect/) · [Algorithm index](../../README.md#algorithm-index) · [Sliding Window](../sliding-window/) →

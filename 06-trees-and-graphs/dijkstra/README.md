@@ -1,16 +1,11 @@
 # Dijkstra’s Algorithm
 
-## Summary
+**Planned** · Graphs
 
-<!-- What problem does this solve? When would I use it? -->
+A direct edge from A to C costs 9. Going via B costs 2 for the first edge and 3 for the second. When does your estimate for C change? Assume directed edges with nonnegative weights.
 
-## Visual walkthrough
+Starter files with checks · [Java](Dijkstra.java) · [Python](dijkstra.py)
 
-<!-- Pick a small input and trace what changes at each step.
-     Save the diagram alongside this README and embed it here. -->
+---
 
-## Complexity
-
-<!-- Give the time and space complexity and explain what each variable measures. -->
-
-[Java](Dijkstra.java) · [Python](dijkstra.py) · [Exercises](exercises/)
+← [Depth-First Search (DFS)](../dfs/) · [Algorithm index](../../README.md#algorithm-index)
